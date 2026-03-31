@@ -39,7 +39,7 @@
     "@google/generative-ai": "^0.21.0",
     "@keyv/mongo": "^2.1.8",
     "@keyv/redis": "^2.8.1",
-    "@langchain/community": "^0.3.14",
+    "@langchain/community": "^1.1.14",
     "@langchain/core": "^0.3.18",
     "@langchain/google-genai": "^0.1.4",
     "@langchain/google-vertexai": "^0.1.4",
